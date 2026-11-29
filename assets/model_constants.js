@@ -2000,17 +2000,25 @@ const MODEL_CONSTANTS = {
             "Peak": 0.88,
             "Off": 0.96
         },
-        "Rain": {
-            "Peak": 0.9,
-            "Off": 0.97
-        },
         "Clear": {
             "Peak": 1.0,
             "Off": 1.0
+        },
+        "Rain": {
+            "Peak": 0.9,
+            "Off": 0.97
         }
     },
-    "FORECAST": {},
+    "FORECAST": {
+        "2026-11-29": "Clear",
+        "2026-11-30": "Clear",
+        "2026-12-01": "Clear",
+        "2026-12-02": "Clear",
+        "2026-12-03": "Rain",
+        "2026-12-04": "Clear",
+        "2026-12-05": "Rain"
+    },
     "META": {
-        "updated_at": "2026-11-28 02:03:10"
+        "updated_at": "2026-11-29 00:14:08"
     }
 };
