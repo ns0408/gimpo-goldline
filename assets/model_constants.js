@@ -1996,6 +1996,10 @@ const MODEL_CONSTANTS = {
         "1": 0.89
     },
     "WEATHER_FACTORS": {
+        "Clear": {
+            "Peak": 1.0,
+            "Off": 1.0
+        },
         "Snow": {
             "Peak": 0.88,
             "Off": 0.96
@@ -2003,22 +2007,10 @@ const MODEL_CONSTANTS = {
         "Rain": {
             "Peak": 0.9,
             "Off": 0.97
-        },
-        "Clear": {
-            "Peak": 1.0,
-            "Off": 1.0
         }
     },
-    "FORECAST": {
-        "2026-11-30": "Clear",
-        "2026-12-01": "Clear",
-        "2026-12-02": "Clear",
-        "2026-12-03": "Rain",
-        "2026-12-04": "Clear",
-        "2026-12-05": "Rain",
-        "2026-12-06": "Rain"
-    },
+    "FORECAST": {},
     "META": {
-        "updated_at": "2026-11-30 01:07:24"
+        "updated_at": "2026-12-01 09:07:14"
     }
 };
